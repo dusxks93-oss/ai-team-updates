@@ -1,8 +1,8 @@
 {
-  "version": "0.3.0",
-  "file": "AI-Team-Update-0.3.0.exe",
-  "sha256": "c55831af47939cd0b522cba6acb621254557da864d0e40efef8ebde8d6220356",
-  "size": 83833196,
-  "notes": "비서 대화, 전체 보기, 예약 업무, 메모·검색, 한 장 보고, 트레이·단축키·알림",
-  "date": "2026-12-11"
+  "version": "0.3.1",
+  "file": "AI-Team-Update-0.3.1.exe",
+  "sha256": "d99c91ea76154a1215ea0afc8bb79c93d8231f7a1ce34ea53ebaab6ee69dd41d",
+  "size": 83853211,
+  "notes": "경영 숫자 화면(손익 그래프·표, 빈 달 직접 입력)",
+  "date": "2026-12-12"
 }
