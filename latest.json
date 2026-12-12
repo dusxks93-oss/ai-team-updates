@@ -1,9 +1,8 @@
 {
-  "version": "0.4.0",
-  "file": "AI-Team-Update-0.4.0.exe",
-  "sha256": "b06ea53e914f4152db7ca6353bb503d1a947e8b245928099d660c777d84988d0",
-  "size": 83895798,
-  "notes": "오늘 화면·담당자 추천·즐겨찾기, 승인본 고정·재승인, 경영 숫자 출처·장부 연결, 놓친 예약·실패 원인·중복 방지, 실행 권한 강화, 업데이트 서명 확인, 리뷰 초안 승인함 연결",
-  "date": "2026-12-12",
-  "sig": "a/a53knW2EFEJCEWCYY+JZK6NjzIJ1JnwQeiINujD+UtHcIK0lHy8DK8VxK0AC1GCJMY5AZe6QlcSnXS0bRuCA=="
+  "version": "0.3.3",
+  "file": "AI-Team-Update-0.3.3.exe",
+  "sha256": "02b8f2a1e7aa2680355900a2fb38c7eeb5d43ffd062b6338518b7a61bab61185",
+  "size": 83851802,
+  "notes": "작업 기록 보존·다시 시키기·결과 복사, 대표 할 일, 승인함 여러 건 승인, 추천 예약, Ctrl+K 빠른 찾기",
+  "date": "2026-12-12"
 }
