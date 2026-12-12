@@ -1,8 +1,8 @@
 {
-  "version": "0.3.1",
-  "file": "AI-Team-Update-0.3.1.exe",
-  "sha256": "d99c91ea76154a1215ea0afc8bb79c93d8231f7a1ce34ea53ebaab6ee69dd41d",
-  "size": 83853211,
-  "notes": "경영 숫자 화면(손익 그래프·표, 빈 달 직접 입력)",
+  "version": "0.3.2",
+  "file": "AI-Team-Update-0.3.2.exe",
+  "sha256": "ce0671bc4f0207d1094941f174646a91a3569d4de555357e63e8433585081b12",
+  "size": 83890743,
+  "notes": "팀 파일 업데이트(손익 도구 빈 달·합계 범위 자동 표시)",
   "date": "2026-12-12"
 }
